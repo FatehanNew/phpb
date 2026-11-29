@@ -22,6 +22,10 @@ class JTTQueryFileResponse extends \Google\Protobuf\Internal\Message
      * Generated from protobuf field <code>repeated .com.fatehan.packets.JTTQueryFileResponse.File files = 2;</code>
      */
     private $files;
+    /**
+     * Generated from protobuf field <code>uint32 total_count = 3;</code>
+     */
+    protected $total_count = 0;
 
     /**
      * Constructor.
@@ -31,6 +35,7 @@ class JTTQueryFileResponse extends \Google\Protobuf\Internal\Message
      *
      *     @type int $serial_no
      *     @type \Fatehan\Packet\Forge\JTTQueryFileResponse\File[] $files
+     *     @type int $total_count
      * }
      */
     public function __construct($data = NULL) {
@@ -78,6 +83,28 @@ class JTTQueryFileResponse extends \Google\Protobuf\Internal\Message
     {
         $arr = GPBUtil::checkRepeatedField($var, \Google\Protobuf\Internal\GPBType::MESSAGE, \Fatehan\Packet\Forge\JTTQueryFileResponse\File::class);
         $this->files = $arr;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>uint32 total_count = 3;</code>
+     * @return int
+     */
+    public function getTotalCount()
+    {
+        return $this->total_count;
+    }
+
+    /**
+     * Generated from protobuf field <code>uint32 total_count = 3;</code>
+     * @param int $var
+     * @return $this
+     */
+    public function setTotalCount(int $var)
+    {
+        GPBUtil::checkUint32($var);
+        $this->total_count = $var;
 
         return $this;
     }

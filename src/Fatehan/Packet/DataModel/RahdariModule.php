@@ -74,6 +74,10 @@ class RahdariModule extends \Google\Protobuf\Internal\Message
      * Generated from protobuf field <code>optional string simcard_number = 17 [json_name = "simcard_number"];</code>
      */
     protected $simcard_number = null;
+    /**
+     * Generated from protobuf field <code>optional string api_key = 18 [json_name = "api_key"];</code>
+     */
+    protected $api_key = null;
 
     /**
      * Constructor.
@@ -96,6 +100,7 @@ class RahdariModule extends \Google\Protobuf\Internal\Message
      *     @type string $vin
      *     @type string $chassis_number
      *     @type string $simcard_number
+     *     @type string $api_key
      * }
      */
     public function __construct($data = NULL) {
@@ -577,6 +582,38 @@ class RahdariModule extends \Google\Protobuf\Internal\Message
     {
         GPBUtil::checkString($var, true);
         $this->simcard_number = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>optional string api_key = 18 [json_name = "api_key"];</code>
+     * @return string
+     */
+    public function getApiKey()
+    {
+        return isset($this->api_key) ? $this->api_key : '';
+    }
+
+    public function hasApiKey()
+    {
+        return isset($this->api_key);
+    }
+
+    public function clearApiKey()
+    {
+        unset($this->api_key);
+    }
+
+    /**
+     * Generated from protobuf field <code>optional string api_key = 18 [json_name = "api_key"];</code>
+     * @param string $var
+     * @return $this
+     */
+    public function setApiKey(string $var)
+    {
+        GPBUtil::checkString($var, true);
+        $this->api_key = $var;
 
         return $this;
     }
