@@ -2940,6 +2940,10 @@ class Permission
      * Generated from protobuf enum <code>CAR_ADDITIONAL_UPDATE = 734;</code>
      */
     const CAR_ADDITIONAL_UPDATE = 734;
+    /**
+     * Generated from protobuf enum <code>RAHDARI_REPORT = 735;</code>
+     */
+    const RAHDARI_REPORT = 735;
 
     private static $valueToName = [
         self::UNSPECIFIED => 'UNSPECIFIED',
@@ -3634,6 +3638,7 @@ class Permission
         self::CAR_ADDITIONAL_SHOW => 'CAR_ADDITIONAL_SHOW',
         self::CAR_ADDITIONAL_CREATE => 'CAR_ADDITIONAL_CREATE',
         self::CAR_ADDITIONAL_UPDATE => 'CAR_ADDITIONAL_UPDATE',
+        self::RAHDARI_REPORT => 'RAHDARI_REPORT',
     ];
 
     public static function name($value)
