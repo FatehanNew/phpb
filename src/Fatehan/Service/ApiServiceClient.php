@@ -122,6 +122,21 @@ class ApiServiceClient extends \Grpc\BaseStub {
     }
 
     /**
+     * List devices with Rahdari module (module_id = 21) including DeviceRepo and DeviceModuleInfo metadata.
+     * @param \Fatehan\Service\RahdariDeviceRequest $argument input argument
+     * @param array $metadata metadata
+     * @param array $options call options
+     * @return \Grpc\UnaryCall
+     */
+    public function RahdariDeviceIndex(\Fatehan\Service\RahdariDeviceRequest $argument,
+      $metadata = [], $options = []) {
+        return $this->_simpleRequest('/com.fatehan.services.ApiService/RahdariDeviceIndex',
+        $argument,
+        ['\Fatehan\Service\RahdariDeviceResponse', 'decode'],
+        $metadata, $options);
+    }
+
+    /**
      * Show detailed information for a single device.
      * @param \Fatehan\Service\DeviceShowRequest $argument input argument
      * @param array $metadata metadata
