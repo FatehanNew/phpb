@@ -3,7 +3,7 @@
 printf "Updating Git repository...\n"
 git pull
 
-PROTOCOLS_DIR="$HOME/apps/go/protocols"
+PROTOCOLS_DIR="$HOME/apps/newApps/protocols"
 #PROTOC_BIN="$HOME/tools/protoc3/bin/protoc"
 PROTOC_BIN="/home/alireza/.local/bin/protoc"
 

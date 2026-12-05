@@ -90,6 +90,126 @@ class Maintenance extends \Google\Protobuf\Internal\Message
      * Generated from protobuf field <code>optional .com.fatehan.devices.MaintenanceService service = 19 [json_name = "service"];</code>
      */
     protected $service = null;
+    /**
+     * Generated from protobuf field <code>repeated uint64 service_ids = 20 [json_name = "service_ids"];</code>
+     */
+    private $service_ids;
+    /**
+     * Generated from protobuf field <code>optional uint64 vendor_id = 21 [json_name = "vendor_id"];</code>
+     */
+    protected $vendor_id = null;
+    /**
+     * Generated from protobuf field <code>optional uint64 assignee_id = 22 [json_name = "assignee_id"];</code>
+     */
+    protected $assignee_id = null;
+    /**
+     * Generated from protobuf field <code>optional uint64 program_id = 23 [json_name = "program_id"];</code>
+     */
+    protected $program_id = null;
+    /**
+     * Generated from protobuf field <code>optional .google.protobuf.Timestamp scheduled_at = 24 [json_name = "scheduled_at"];</code>
+     */
+    protected $scheduled_at = null;
+    /**
+     * Generated from protobuf field <code>optional .google.protobuf.Timestamp completed_at = 25 [json_name = "completed_at"];</code>
+     */
+    protected $completed_at = null;
+    /**
+     * Generated from protobuf field <code>optional uint64 odometer = 26 [json_name = "odometer"];</code>
+     */
+    protected $odometer = null;
+    /**
+     * Generated from protobuf field <code>repeated .com.fatehan.devices.MaintenanceLineItem line_items = 27 [json_name = "line_items"];</code>
+     */
+    private $line_items;
+    /**
+     * Generated from protobuf field <code>optional uint64 expense_id = 28 [json_name = "expense_id"];</code>
+     */
+    protected $expense_id = null;
+    /**
+     * Generated from protobuf field <code>repeated uint64 resolved_issue_ids = 29 [json_name = "resolved_issue_ids"];</code>
+     */
+    private $resolved_issue_ids;
+    /**
+     * Generated from protobuf field <code>repeated uint64 file_ids = 30 [json_name = "file_ids"];</code>
+     */
+    private $file_ids;
+    /**
+     * Generated from protobuf field <code>.com.fatehan.devices.MaintenanceDueState due_state = 31 [json_name = "due_state"];</code>
+     */
+    protected $due_state = 0;
+    /**
+     * Generated from protobuf field <code>bool visit_seen = 32 [json_name = "visit_seen"];</code>
+     */
+    protected $visit_seen = false;
+    /**
+     * Generated from protobuf field <code>optional .google.protobuf.Timestamp visit_entered_at = 33 [json_name = "visit_entered_at"];</code>
+     */
+    protected $visit_entered_at = null;
+    /**
+     * Generated from protobuf field <code>optional .google.protobuf.Timestamp visit_left_at = 34 [json_name = "visit_left_at"];</code>
+     */
+    protected $visit_left_at = null;
+    /**
+     * Generated from protobuf field <code>optional uint32 closest_approach_m = 35 [json_name = "closest_approach_m"];</code>
+     */
+    protected $closest_approach_m = null;
+    /**
+     * Generated from protobuf field <code>optional string no_visit_reason = 36 [json_name = "no_visit_reason"];</code>
+     */
+    protected $no_visit_reason = null;
+    /**
+     * Generated from protobuf field <code>optional string notes = 37 [json_name = "notes"];</code>
+     */
+    protected $notes = null;
+    /**
+     * Generated from protobuf field <code>optional string review_note = 38 [json_name = "review_note"];</code>
+     */
+    protected $review_note = null;
+    /**
+     * Generated from protobuf field <code>optional uint64 reviewed_by = 39 [json_name = "reviewed_by"];</code>
+     */
+    protected $reviewed_by = null;
+    /**
+     * Generated from protobuf field <code>optional .google.protobuf.Timestamp reviewed_at = 40 [json_name = "reviewed_at"];</code>
+     */
+    protected $reviewed_at = null;
+    /**
+     * Generated from protobuf field <code>optional uint64 out_of_service_id = 41 [json_name = "out_of_service_id"];</code>
+     */
+    protected $out_of_service_id = null;
+    /**
+     * Generated from protobuf field <code>optional .com.fatehan.devices.Vendor vendor = 42 [json_name = "vendor"];</code>
+     */
+    protected $vendor = null;
+    /**
+     * Generated from protobuf field <code>repeated .com.fatehan.devices.MaintenanceService services = 43 [json_name = "services"];</code>
+     */
+    private $services;
+    /**
+     * Generated from protobuf field <code>optional double total_cost = 44 [json_name = "total_cost"];</code>
+     */
+    protected $total_cost = null;
+    /**
+     * Generated from protobuf field <code>optional uint64 due_mileage = 45 [json_name = "due_mileage"];</code>
+     */
+    protected $due_mileage = null;
+    /**
+     * Generated from protobuf field <code>optional string client_uuid = 46 [json_name = "client_uuid"];</code>
+     */
+    protected $client_uuid = null;
+    /**
+     * Generated from protobuf field <code>repeated .com.fatehan.devices.Issue open_issues = 47 [json_name = "open_issues"];</code>
+     */
+    private $open_issues;
+    /**
+     * Generated from protobuf field <code>repeated .com.fatehan.devices.Issue issues = 48 [json_name = "issues"];</code>
+     */
+    private $issues;
+    /**
+     * Generated from protobuf field <code>repeated .com.fatehan.devices.FleetDocument files = 49 [json_name = "files"];</code>
+     */
+    private $files;
 
     /**
      * Constructor.
@@ -116,6 +236,36 @@ class Maintenance extends \Google\Protobuf\Internal\Message
      *     @type \Google\Protobuf\Timestamp $created_at
      *     @type \Google\Protobuf\Timestamp $updated_at
      *     @type \Fatehan\Device\Maintenance\MaintenanceService $service
+     *     @type int[]|string[] $service_ids
+     *     @type int|string $vendor_id
+     *     @type int|string $assignee_id
+     *     @type int|string $program_id
+     *     @type \Google\Protobuf\Timestamp $scheduled_at
+     *     @type \Google\Protobuf\Timestamp $completed_at
+     *     @type int|string $odometer
+     *     @type \Fatehan\Device\Maintenance\MaintenanceLineItem[] $line_items
+     *     @type int|string $expense_id
+     *     @type int[]|string[] $resolved_issue_ids
+     *     @type int[]|string[] $file_ids
+     *     @type int $due_state
+     *     @type bool $visit_seen
+     *     @type \Google\Protobuf\Timestamp $visit_entered_at
+     *     @type \Google\Protobuf\Timestamp $visit_left_at
+     *     @type int $closest_approach_m
+     *     @type string $no_visit_reason
+     *     @type string $notes
+     *     @type string $review_note
+     *     @type int|string $reviewed_by
+     *     @type \Google\Protobuf\Timestamp $reviewed_at
+     *     @type int|string $out_of_service_id
+     *     @type \Fatehan\Device\Fleet\Vendor $vendor
+     *     @type \Fatehan\Device\Maintenance\MaintenanceService[] $services
+     *     @type float $total_cost
+     *     @type int|string $due_mileage
+     *     @type string $client_uuid
+     *     @type \Fatehan\Device\Fleet\Issue[] $open_issues
+     *     @type \Fatehan\Device\Fleet\Issue[] $issues
+     *     @type \Fatehan\Device\Fleet\FleetDocument[] $files
      * }
      */
     public function __construct($data = NULL) {
@@ -651,6 +801,858 @@ class Maintenance extends \Google\Protobuf\Internal\Message
     public function setService(\Fatehan\Device\Maintenance\MaintenanceService|null $var)
     {
         $this->service = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>repeated uint64 service_ids = 20 [json_name = "service_ids"];</code>
+     * @return RepeatedField<int>|RepeatedField<string>
+     */
+    public function getServiceIds()
+    {
+        return $this->service_ids;
+    }
+
+    /**
+     * Generated from protobuf field <code>repeated uint64 service_ids = 20 [json_name = "service_ids"];</code>
+     * @param int[]|string[] $var
+     * @return $this
+     */
+    public function setServiceIds(array|RepeatedField $var)
+    {
+        $arr = GPBUtil::checkRepeatedField($var, \Google\Protobuf\Internal\GPBType::UINT64);
+        $this->service_ids = $arr;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>optional uint64 vendor_id = 21 [json_name = "vendor_id"];</code>
+     * @return int|string
+     */
+    public function getVendorId()
+    {
+        return isset($this->vendor_id) ? $this->vendor_id : GPBUtil::compatibleInt64(0, '0');
+    }
+
+    public function hasVendorId()
+    {
+        return isset($this->vendor_id);
+    }
+
+    public function clearVendorId()
+    {
+        unset($this->vendor_id);
+    }
+
+    /**
+     * Generated from protobuf field <code>optional uint64 vendor_id = 21 [json_name = "vendor_id"];</code>
+     * @param int|string $var
+     * @return $this
+     */
+    public function setVendorId(int|string $var)
+    {
+        GPBUtil::checkUint64($var);
+        $this->vendor_id = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>optional uint64 assignee_id = 22 [json_name = "assignee_id"];</code>
+     * @return int|string
+     */
+    public function getAssigneeId()
+    {
+        return isset($this->assignee_id) ? $this->assignee_id : GPBUtil::compatibleInt64(0, '0');
+    }
+
+    public function hasAssigneeId()
+    {
+        return isset($this->assignee_id);
+    }
+
+    public function clearAssigneeId()
+    {
+        unset($this->assignee_id);
+    }
+
+    /**
+     * Generated from protobuf field <code>optional uint64 assignee_id = 22 [json_name = "assignee_id"];</code>
+     * @param int|string $var
+     * @return $this
+     */
+    public function setAssigneeId(int|string $var)
+    {
+        GPBUtil::checkUint64($var);
+        $this->assignee_id = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>optional uint64 program_id = 23 [json_name = "program_id"];</code>
+     * @return int|string
+     */
+    public function getProgramId()
+    {
+        return isset($this->program_id) ? $this->program_id : GPBUtil::compatibleInt64(0, '0');
+    }
+
+    public function hasProgramId()
+    {
+        return isset($this->program_id);
+    }
+
+    public function clearProgramId()
+    {
+        unset($this->program_id);
+    }
+
+    /**
+     * Generated from protobuf field <code>optional uint64 program_id = 23 [json_name = "program_id"];</code>
+     * @param int|string $var
+     * @return $this
+     */
+    public function setProgramId(int|string $var)
+    {
+        GPBUtil::checkUint64($var);
+        $this->program_id = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>optional .google.protobuf.Timestamp scheduled_at = 24 [json_name = "scheduled_at"];</code>
+     * @return \Google\Protobuf\Timestamp|null
+     */
+    public function getScheduledAt()
+    {
+        return $this->scheduled_at;
+    }
+
+    public function hasScheduledAt()
+    {
+        return isset($this->scheduled_at);
+    }
+
+    public function clearScheduledAt()
+    {
+        unset($this->scheduled_at);
+    }
+
+    /**
+     * Generated from protobuf field <code>optional .google.protobuf.Timestamp scheduled_at = 24 [json_name = "scheduled_at"];</code>
+     * @param \Google\Protobuf\Timestamp $var
+     * @return $this
+     */
+    public function setScheduledAt(\Google\Protobuf\Timestamp|null $var)
+    {
+        $this->scheduled_at = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>optional .google.protobuf.Timestamp completed_at = 25 [json_name = "completed_at"];</code>
+     * @return \Google\Protobuf\Timestamp|null
+     */
+    public function getCompletedAt()
+    {
+        return $this->completed_at;
+    }
+
+    public function hasCompletedAt()
+    {
+        return isset($this->completed_at);
+    }
+
+    public function clearCompletedAt()
+    {
+        unset($this->completed_at);
+    }
+
+    /**
+     * Generated from protobuf field <code>optional .google.protobuf.Timestamp completed_at = 25 [json_name = "completed_at"];</code>
+     * @param \Google\Protobuf\Timestamp $var
+     * @return $this
+     */
+    public function setCompletedAt(\Google\Protobuf\Timestamp|null $var)
+    {
+        $this->completed_at = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>optional uint64 odometer = 26 [json_name = "odometer"];</code>
+     * @return int|string
+     */
+    public function getOdometer()
+    {
+        return isset($this->odometer) ? $this->odometer : GPBUtil::compatibleInt64(0, '0');
+    }
+
+    public function hasOdometer()
+    {
+        return isset($this->odometer);
+    }
+
+    public function clearOdometer()
+    {
+        unset($this->odometer);
+    }
+
+    /**
+     * Generated from protobuf field <code>optional uint64 odometer = 26 [json_name = "odometer"];</code>
+     * @param int|string $var
+     * @return $this
+     */
+    public function setOdometer(int|string $var)
+    {
+        GPBUtil::checkUint64($var);
+        $this->odometer = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>repeated .com.fatehan.devices.MaintenanceLineItem line_items = 27 [json_name = "line_items"];</code>
+     * @return RepeatedField<\Fatehan\Device\Maintenance\MaintenanceLineItem>
+     */
+    public function getLineItems()
+    {
+        return $this->line_items;
+    }
+
+    /**
+     * Generated from protobuf field <code>repeated .com.fatehan.devices.MaintenanceLineItem line_items = 27 [json_name = "line_items"];</code>
+     * @param \Fatehan\Device\Maintenance\MaintenanceLineItem[] $var
+     * @return $this
+     */
+    public function setLineItems(array|RepeatedField $var)
+    {
+        $arr = GPBUtil::checkRepeatedField($var, \Google\Protobuf\Internal\GPBType::MESSAGE, \Fatehan\Device\Maintenance\MaintenanceLineItem::class);
+        $this->line_items = $arr;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>optional uint64 expense_id = 28 [json_name = "expense_id"];</code>
+     * @return int|string
+     */
+    public function getExpenseId()
+    {
+        return isset($this->expense_id) ? $this->expense_id : GPBUtil::compatibleInt64(0, '0');
+    }
+
+    public function hasExpenseId()
+    {
+        return isset($this->expense_id);
+    }
+
+    public function clearExpenseId()
+    {
+        unset($this->expense_id);
+    }
+
+    /**
+     * Generated from protobuf field <code>optional uint64 expense_id = 28 [json_name = "expense_id"];</code>
+     * @param int|string $var
+     * @return $this
+     */
+    public function setExpenseId(int|string $var)
+    {
+        GPBUtil::checkUint64($var);
+        $this->expense_id = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>repeated uint64 resolved_issue_ids = 29 [json_name = "resolved_issue_ids"];</code>
+     * @return RepeatedField<int>|RepeatedField<string>
+     */
+    public function getResolvedIssueIds()
+    {
+        return $this->resolved_issue_ids;
+    }
+
+    /**
+     * Generated from protobuf field <code>repeated uint64 resolved_issue_ids = 29 [json_name = "resolved_issue_ids"];</code>
+     * @param int[]|string[] $var
+     * @return $this
+     */
+    public function setResolvedIssueIds(array|RepeatedField $var)
+    {
+        $arr = GPBUtil::checkRepeatedField($var, \Google\Protobuf\Internal\GPBType::UINT64);
+        $this->resolved_issue_ids = $arr;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>repeated uint64 file_ids = 30 [json_name = "file_ids"];</code>
+     * @return RepeatedField<int>|RepeatedField<string>
+     */
+    public function getFileIds()
+    {
+        return $this->file_ids;
+    }
+
+    /**
+     * Generated from protobuf field <code>repeated uint64 file_ids = 30 [json_name = "file_ids"];</code>
+     * @param int[]|string[] $var
+     * @return $this
+     */
+    public function setFileIds(array|RepeatedField $var)
+    {
+        $arr = GPBUtil::checkRepeatedField($var, \Google\Protobuf\Internal\GPBType::UINT64);
+        $this->file_ids = $arr;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>.com.fatehan.devices.MaintenanceDueState due_state = 31 [json_name = "due_state"];</code>
+     * @return int one of the values in {@see \Fatehan\Device\Maintenance\MaintenanceDueState}
+     */
+    public function getDueState()
+    {
+        return $this->due_state;
+    }
+
+    /**
+     * Generated from protobuf field <code>.com.fatehan.devices.MaintenanceDueState due_state = 31 [json_name = "due_state"];</code>
+     * @param int $var one of the values in {@see \Fatehan\Device\Maintenance\MaintenanceDueState}
+     * @return $this
+     */
+    public function setDueState(int $var)
+    {
+        GPBUtil::checkEnum($var, \Fatehan\Device\Maintenance\MaintenanceDueState::class);
+        $this->due_state = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>bool visit_seen = 32 [json_name = "visit_seen"];</code>
+     * @return bool
+     */
+    public function getVisitSeen()
+    {
+        return $this->visit_seen;
+    }
+
+    /**
+     * Generated from protobuf field <code>bool visit_seen = 32 [json_name = "visit_seen"];</code>
+     * @param bool $var
+     * @return $this
+     */
+    public function setVisitSeen(bool $var)
+    {
+        $this->visit_seen = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>optional .google.protobuf.Timestamp visit_entered_at = 33 [json_name = "visit_entered_at"];</code>
+     * @return \Google\Protobuf\Timestamp|null
+     */
+    public function getVisitEnteredAt()
+    {
+        return $this->visit_entered_at;
+    }
+
+    public function hasVisitEnteredAt()
+    {
+        return isset($this->visit_entered_at);
+    }
+
+    public function clearVisitEnteredAt()
+    {
+        unset($this->visit_entered_at);
+    }
+
+    /**
+     * Generated from protobuf field <code>optional .google.protobuf.Timestamp visit_entered_at = 33 [json_name = "visit_entered_at"];</code>
+     * @param \Google\Protobuf\Timestamp $var
+     * @return $this
+     */
+    public function setVisitEnteredAt(\Google\Protobuf\Timestamp|null $var)
+    {
+        $this->visit_entered_at = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>optional .google.protobuf.Timestamp visit_left_at = 34 [json_name = "visit_left_at"];</code>
+     * @return \Google\Protobuf\Timestamp|null
+     */
+    public function getVisitLeftAt()
+    {
+        return $this->visit_left_at;
+    }
+
+    public function hasVisitLeftAt()
+    {
+        return isset($this->visit_left_at);
+    }
+
+    public function clearVisitLeftAt()
+    {
+        unset($this->visit_left_at);
+    }
+
+    /**
+     * Generated from protobuf field <code>optional .google.protobuf.Timestamp visit_left_at = 34 [json_name = "visit_left_at"];</code>
+     * @param \Google\Protobuf\Timestamp $var
+     * @return $this
+     */
+    public function setVisitLeftAt(\Google\Protobuf\Timestamp|null $var)
+    {
+        $this->visit_left_at = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>optional uint32 closest_approach_m = 35 [json_name = "closest_approach_m"];</code>
+     * @return int
+     */
+    public function getClosestApproachM()
+    {
+        return isset($this->closest_approach_m) ? $this->closest_approach_m : 0;
+    }
+
+    public function hasClosestApproachM()
+    {
+        return isset($this->closest_approach_m);
+    }
+
+    public function clearClosestApproachM()
+    {
+        unset($this->closest_approach_m);
+    }
+
+    /**
+     * Generated from protobuf field <code>optional uint32 closest_approach_m = 35 [json_name = "closest_approach_m"];</code>
+     * @param int $var
+     * @return $this
+     */
+    public function setClosestApproachM(int $var)
+    {
+        GPBUtil::checkUint32($var);
+        $this->closest_approach_m = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>optional string no_visit_reason = 36 [json_name = "no_visit_reason"];</code>
+     * @return string
+     */
+    public function getNoVisitReason()
+    {
+        return isset($this->no_visit_reason) ? $this->no_visit_reason : '';
+    }
+
+    public function hasNoVisitReason()
+    {
+        return isset($this->no_visit_reason);
+    }
+
+    public function clearNoVisitReason()
+    {
+        unset($this->no_visit_reason);
+    }
+
+    /**
+     * Generated from protobuf field <code>optional string no_visit_reason = 36 [json_name = "no_visit_reason"];</code>
+     * @param string $var
+     * @return $this
+     */
+    public function setNoVisitReason(string $var)
+    {
+        GPBUtil::checkString($var, true);
+        $this->no_visit_reason = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>optional string notes = 37 [json_name = "notes"];</code>
+     * @return string
+     */
+    public function getNotes()
+    {
+        return isset($this->notes) ? $this->notes : '';
+    }
+
+    public function hasNotes()
+    {
+        return isset($this->notes);
+    }
+
+    public function clearNotes()
+    {
+        unset($this->notes);
+    }
+
+    /**
+     * Generated from protobuf field <code>optional string notes = 37 [json_name = "notes"];</code>
+     * @param string $var
+     * @return $this
+     */
+    public function setNotes(string $var)
+    {
+        GPBUtil::checkString($var, true);
+        $this->notes = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>optional string review_note = 38 [json_name = "review_note"];</code>
+     * @return string
+     */
+    public function getReviewNote()
+    {
+        return isset($this->review_note) ? $this->review_note : '';
+    }
+
+    public function hasReviewNote()
+    {
+        return isset($this->review_note);
+    }
+
+    public function clearReviewNote()
+    {
+        unset($this->review_note);
+    }
+
+    /**
+     * Generated from protobuf field <code>optional string review_note = 38 [json_name = "review_note"];</code>
+     * @param string $var
+     * @return $this
+     */
+    public function setReviewNote(string $var)
+    {
+        GPBUtil::checkString($var, true);
+        $this->review_note = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>optional uint64 reviewed_by = 39 [json_name = "reviewed_by"];</code>
+     * @return int|string
+     */
+    public function getReviewedBy()
+    {
+        return isset($this->reviewed_by) ? $this->reviewed_by : GPBUtil::compatibleInt64(0, '0');
+    }
+
+    public function hasReviewedBy()
+    {
+        return isset($this->reviewed_by);
+    }
+
+    public function clearReviewedBy()
+    {
+        unset($this->reviewed_by);
+    }
+
+    /**
+     * Generated from protobuf field <code>optional uint64 reviewed_by = 39 [json_name = "reviewed_by"];</code>
+     * @param int|string $var
+     * @return $this
+     */
+    public function setReviewedBy(int|string $var)
+    {
+        GPBUtil::checkUint64($var);
+        $this->reviewed_by = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>optional .google.protobuf.Timestamp reviewed_at = 40 [json_name = "reviewed_at"];</code>
+     * @return \Google\Protobuf\Timestamp|null
+     */
+    public function getReviewedAt()
+    {
+        return $this->reviewed_at;
+    }
+
+    public function hasReviewedAt()
+    {
+        return isset($this->reviewed_at);
+    }
+
+    public function clearReviewedAt()
+    {
+        unset($this->reviewed_at);
+    }
+
+    /**
+     * Generated from protobuf field <code>optional .google.protobuf.Timestamp reviewed_at = 40 [json_name = "reviewed_at"];</code>
+     * @param \Google\Protobuf\Timestamp $var
+     * @return $this
+     */
+    public function setReviewedAt(\Google\Protobuf\Timestamp|null $var)
+    {
+        $this->reviewed_at = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>optional uint64 out_of_service_id = 41 [json_name = "out_of_service_id"];</code>
+     * @return int|string
+     */
+    public function getOutOfServiceId()
+    {
+        return isset($this->out_of_service_id) ? $this->out_of_service_id : GPBUtil::compatibleInt64(0, '0');
+    }
+
+    public function hasOutOfServiceId()
+    {
+        return isset($this->out_of_service_id);
+    }
+
+    public function clearOutOfServiceId()
+    {
+        unset($this->out_of_service_id);
+    }
+
+    /**
+     * Generated from protobuf field <code>optional uint64 out_of_service_id = 41 [json_name = "out_of_service_id"];</code>
+     * @param int|string $var
+     * @return $this
+     */
+    public function setOutOfServiceId(int|string $var)
+    {
+        GPBUtil::checkUint64($var);
+        $this->out_of_service_id = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>optional .com.fatehan.devices.Vendor vendor = 42 [json_name = "vendor"];</code>
+     * @return \Fatehan\Device\Fleet\Vendor|null
+     */
+    public function getVendor()
+    {
+        return $this->vendor;
+    }
+
+    public function hasVendor()
+    {
+        return isset($this->vendor);
+    }
+
+    public function clearVendor()
+    {
+        unset($this->vendor);
+    }
+
+    /**
+     * Generated from protobuf field <code>optional .com.fatehan.devices.Vendor vendor = 42 [json_name = "vendor"];</code>
+     * @param \Fatehan\Device\Fleet\Vendor $var
+     * @return $this
+     */
+    public function setVendor(\Fatehan\Device\Fleet\Vendor|null $var)
+    {
+        $this->vendor = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>repeated .com.fatehan.devices.MaintenanceService services = 43 [json_name = "services"];</code>
+     * @return RepeatedField<\Fatehan\Device\Maintenance\MaintenanceService>
+     */
+    public function getServices()
+    {
+        return $this->services;
+    }
+
+    /**
+     * Generated from protobuf field <code>repeated .com.fatehan.devices.MaintenanceService services = 43 [json_name = "services"];</code>
+     * @param \Fatehan\Device\Maintenance\MaintenanceService[] $var
+     * @return $this
+     */
+    public function setServices(array|RepeatedField $var)
+    {
+        $arr = GPBUtil::checkRepeatedField($var, \Google\Protobuf\Internal\GPBType::MESSAGE, \Fatehan\Device\Maintenance\MaintenanceService::class);
+        $this->services = $arr;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>optional double total_cost = 44 [json_name = "total_cost"];</code>
+     * @return float
+     */
+    public function getTotalCost()
+    {
+        return isset($this->total_cost) ? $this->total_cost : 0.0;
+    }
+
+    public function hasTotalCost()
+    {
+        return isset($this->total_cost);
+    }
+
+    public function clearTotalCost()
+    {
+        unset($this->total_cost);
+    }
+
+    /**
+     * Generated from protobuf field <code>optional double total_cost = 44 [json_name = "total_cost"];</code>
+     * @param float $var
+     * @return $this
+     */
+    public function setTotalCost(float $var)
+    {
+        $this->total_cost = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>optional uint64 due_mileage = 45 [json_name = "due_mileage"];</code>
+     * @return int|string
+     */
+    public function getDueMileage()
+    {
+        return isset($this->due_mileage) ? $this->due_mileage : GPBUtil::compatibleInt64(0, '0');
+    }
+
+    public function hasDueMileage()
+    {
+        return isset($this->due_mileage);
+    }
+
+    public function clearDueMileage()
+    {
+        unset($this->due_mileage);
+    }
+
+    /**
+     * Generated from protobuf field <code>optional uint64 due_mileage = 45 [json_name = "due_mileage"];</code>
+     * @param int|string $var
+     * @return $this
+     */
+    public function setDueMileage(int|string $var)
+    {
+        GPBUtil::checkUint64($var);
+        $this->due_mileage = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>optional string client_uuid = 46 [json_name = "client_uuid"];</code>
+     * @return string
+     */
+    public function getClientUuid()
+    {
+        return isset($this->client_uuid) ? $this->client_uuid : '';
+    }
+
+    public function hasClientUuid()
+    {
+        return isset($this->client_uuid);
+    }
+
+    public function clearClientUuid()
+    {
+        unset($this->client_uuid);
+    }
+
+    /**
+     * Generated from protobuf field <code>optional string client_uuid = 46 [json_name = "client_uuid"];</code>
+     * @param string $var
+     * @return $this
+     */
+    public function setClientUuid(string $var)
+    {
+        GPBUtil::checkString($var, true);
+        $this->client_uuid = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>repeated .com.fatehan.devices.Issue open_issues = 47 [json_name = "open_issues"];</code>
+     * @return RepeatedField<\Fatehan\Device\Fleet\Issue>
+     */
+    public function getOpenIssues()
+    {
+        return $this->open_issues;
+    }
+
+    /**
+     * Generated from protobuf field <code>repeated .com.fatehan.devices.Issue open_issues = 47 [json_name = "open_issues"];</code>
+     * @param \Fatehan\Device\Fleet\Issue[] $var
+     * @return $this
+     */
+    public function setOpenIssues(array|RepeatedField $var)
+    {
+        $arr = GPBUtil::checkRepeatedField($var, \Google\Protobuf\Internal\GPBType::MESSAGE, \Fatehan\Device\Fleet\Issue::class);
+        $this->open_issues = $arr;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>repeated .com.fatehan.devices.Issue issues = 48 [json_name = "issues"];</code>
+     * @return RepeatedField<\Fatehan\Device\Fleet\Issue>
+     */
+    public function getIssues()
+    {
+        return $this->issues;
+    }
+
+    /**
+     * Generated from protobuf field <code>repeated .com.fatehan.devices.Issue issues = 48 [json_name = "issues"];</code>
+     * @param \Fatehan\Device\Fleet\Issue[] $var
+     * @return $this
+     */
+    public function setIssues(array|RepeatedField $var)
+    {
+        $arr = GPBUtil::checkRepeatedField($var, \Google\Protobuf\Internal\GPBType::MESSAGE, \Fatehan\Device\Fleet\Issue::class);
+        $this->issues = $arr;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>repeated .com.fatehan.devices.FleetDocument files = 49 [json_name = "files"];</code>
+     * @return RepeatedField<\Fatehan\Device\Fleet\FleetDocument>
+     */
+    public function getFiles()
+    {
+        return $this->files;
+    }
+
+    /**
+     * Generated from protobuf field <code>repeated .com.fatehan.devices.FleetDocument files = 49 [json_name = "files"];</code>
+     * @param \Fatehan\Device\Fleet\FleetDocument[] $var
+     * @return $this
+     */
+    public function setFiles(array|RepeatedField $var)
+    {
+        $arr = GPBUtil::checkRepeatedField($var, \Google\Protobuf\Internal\GPBType::MESSAGE, \Fatehan\Device\Fleet\FleetDocument::class);
+        $this->files = $arr;
 
         return $this;
     }

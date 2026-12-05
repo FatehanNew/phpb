@@ -58,6 +58,34 @@ class MaintenanceService extends \Google\Protobuf\Internal\Message
      * Generated from protobuf field <code>optional .google.protobuf.Timestamp updated_at = 11 [json_name = "updated_at"];</code>
      */
     protected $updated_at = null;
+    /**
+     * Generated from protobuf field <code>optional string category = 12 [json_name = "category"];</code>
+     */
+    protected $category = null;
+    /**
+     * Generated from protobuf field <code>optional uint64 due_soon_mileage = 13 [json_name = "due_soon_mileage"];</code>
+     */
+    protected $due_soon_mileage = null;
+    /**
+     * Generated from protobuf field <code>optional uint32 due_soon_days = 14 [json_name = "due_soon_days"];</code>
+     */
+    protected $due_soon_days = null;
+    /**
+     * Generated from protobuf field <code>bool safety_critical = 15 [json_name = "safety_critical"];</code>
+     */
+    protected $safety_critical = false;
+    /**
+     * Generated from protobuf field <code>repeated uint64 notify_role_ids = 16 [json_name = "notify_role_ids"];</code>
+     */
+    private $notify_role_ids;
+    /**
+     * Generated from protobuf field <code>bool is_active = 17 [json_name = "is_active"];</code>
+     */
+    protected $is_active = false;
+    /**
+     * Generated from protobuf field <code>optional string description = 18 [json_name = "description"];</code>
+     */
+    protected $description = null;
 
     /**
      * Constructor.
@@ -76,6 +104,13 @@ class MaintenanceService extends \Google\Protobuf\Internal\Message
      *     @type int|string $expire_active_duration_period
      *     @type \Google\Protobuf\Timestamp $created_at
      *     @type \Google\Protobuf\Timestamp $updated_at
+     *     @type string $category
+     *     @type int|string $due_soon_mileage
+     *     @type int $due_soon_days
+     *     @type bool $safety_critical
+     *     @type int[]|string[] $notify_role_ids
+     *     @type bool $is_active
+     *     @type string $description
      * }
      */
     public function __construct($data = NULL) {
@@ -388,6 +423,198 @@ class MaintenanceService extends \Google\Protobuf\Internal\Message
     public function setUpdatedAt(\Google\Protobuf\Timestamp|null $var)
     {
         $this->updated_at = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>optional string category = 12 [json_name = "category"];</code>
+     * @return string
+     */
+    public function getCategory()
+    {
+        return isset($this->category) ? $this->category : '';
+    }
+
+    public function hasCategory()
+    {
+        return isset($this->category);
+    }
+
+    public function clearCategory()
+    {
+        unset($this->category);
+    }
+
+    /**
+     * Generated from protobuf field <code>optional string category = 12 [json_name = "category"];</code>
+     * @param string $var
+     * @return $this
+     */
+    public function setCategory(string $var)
+    {
+        GPBUtil::checkString($var, true);
+        $this->category = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>optional uint64 due_soon_mileage = 13 [json_name = "due_soon_mileage"];</code>
+     * @return int|string
+     */
+    public function getDueSoonMileage()
+    {
+        return isset($this->due_soon_mileage) ? $this->due_soon_mileage : GPBUtil::compatibleInt64(0, '0');
+    }
+
+    public function hasDueSoonMileage()
+    {
+        return isset($this->due_soon_mileage);
+    }
+
+    public function clearDueSoonMileage()
+    {
+        unset($this->due_soon_mileage);
+    }
+
+    /**
+     * Generated from protobuf field <code>optional uint64 due_soon_mileage = 13 [json_name = "due_soon_mileage"];</code>
+     * @param int|string $var
+     * @return $this
+     */
+    public function setDueSoonMileage(int|string $var)
+    {
+        GPBUtil::checkUint64($var);
+        $this->due_soon_mileage = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>optional uint32 due_soon_days = 14 [json_name = "due_soon_days"];</code>
+     * @return int
+     */
+    public function getDueSoonDays()
+    {
+        return isset($this->due_soon_days) ? $this->due_soon_days : 0;
+    }
+
+    public function hasDueSoonDays()
+    {
+        return isset($this->due_soon_days);
+    }
+
+    public function clearDueSoonDays()
+    {
+        unset($this->due_soon_days);
+    }
+
+    /**
+     * Generated from protobuf field <code>optional uint32 due_soon_days = 14 [json_name = "due_soon_days"];</code>
+     * @param int $var
+     * @return $this
+     */
+    public function setDueSoonDays(int $var)
+    {
+        GPBUtil::checkUint32($var);
+        $this->due_soon_days = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>bool safety_critical = 15 [json_name = "safety_critical"];</code>
+     * @return bool
+     */
+    public function getSafetyCritical()
+    {
+        return $this->safety_critical;
+    }
+
+    /**
+     * Generated from protobuf field <code>bool safety_critical = 15 [json_name = "safety_critical"];</code>
+     * @param bool $var
+     * @return $this
+     */
+    public function setSafetyCritical(bool $var)
+    {
+        $this->safety_critical = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>repeated uint64 notify_role_ids = 16 [json_name = "notify_role_ids"];</code>
+     * @return RepeatedField<int>|RepeatedField<string>
+     */
+    public function getNotifyRoleIds()
+    {
+        return $this->notify_role_ids;
+    }
+
+    /**
+     * Generated from protobuf field <code>repeated uint64 notify_role_ids = 16 [json_name = "notify_role_ids"];</code>
+     * @param int[]|string[] $var
+     * @return $this
+     */
+    public function setNotifyRoleIds(array|RepeatedField $var)
+    {
+        $arr = GPBUtil::checkRepeatedField($var, \Google\Protobuf\Internal\GPBType::UINT64);
+        $this->notify_role_ids = $arr;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>bool is_active = 17 [json_name = "is_active"];</code>
+     * @return bool
+     */
+    public function getIsActive()
+    {
+        return $this->is_active;
+    }
+
+    /**
+     * Generated from protobuf field <code>bool is_active = 17 [json_name = "is_active"];</code>
+     * @param bool $var
+     * @return $this
+     */
+    public function setIsActive(bool $var)
+    {
+        $this->is_active = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>optional string description = 18 [json_name = "description"];</code>
+     * @return string
+     */
+    public function getDescription()
+    {
+        return isset($this->description) ? $this->description : '';
+    }
+
+    public function hasDescription()
+    {
+        return isset($this->description);
+    }
+
+    public function clearDescription()
+    {
+        unset($this->description);
+    }
+
+    /**
+     * Generated from protobuf field <code>optional string description = 18 [json_name = "description"];</code>
+     * @param string $var
+     * @return $this
+     */
+    public function setDescription(string $var)
+    {
+        GPBUtil::checkString($var, true);
+        $this->description = $var;
 
         return $this;
     }

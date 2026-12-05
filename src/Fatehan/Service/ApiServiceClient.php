@@ -212,6 +212,62 @@ class ApiServiceClient extends \Grpc\BaseStub {
     }
 
     /**
+     * @param \Fatehan\Service\FleetInboxRequest $argument input argument
+     * @param array $metadata metadata
+     * @param array $options call options
+     * @return \Grpc\UnaryCall
+     */
+    public function FleetInboxIndex(\Fatehan\Service\FleetInboxRequest $argument,
+      $metadata = [], $options = []) {
+        return $this->_simpleRequest('/com.fatehan.services.ApiService/FleetInboxIndex',
+        $argument,
+        ['\Fatehan\Service\FleetInboxResponse', 'decode'],
+        $metadata, $options);
+    }
+
+    /**
+     * @param \Fatehan\Service\FleetOverviewRequest $argument input argument
+     * @param array $metadata metadata
+     * @param array $options call options
+     * @return \Grpc\UnaryCall
+     */
+    public function FleetOverview(\Fatehan\Service\FleetOverviewRequest $argument,
+      $metadata = [], $options = []) {
+        return $this->_simpleRequest('/com.fatehan.services.ApiService/FleetOverview',
+        $argument,
+        ['\Fatehan\Service\FleetOverviewResponse', 'decode'],
+        $metadata, $options);
+    }
+
+    /**
+     * @param \Fatehan\Service\FleetExpenseReportRequest $argument input argument
+     * @param array $metadata metadata
+     * @param array $options call options
+     * @return \Grpc\UnaryCall
+     */
+    public function FleetExpenseReport(\Fatehan\Service\FleetExpenseReportRequest $argument,
+      $metadata = [], $options = []) {
+        return $this->_simpleRequest('/com.fatehan.services.ApiService/FleetExpenseReport',
+        $argument,
+        ['\Fatehan\Service\FleetExpenseReportResponse', 'decode'],
+        $metadata, $options);
+    }
+
+    /**
+     * @param \Fatehan\Service\FleetDeviceSummaryRequest $argument input argument
+     * @param array $metadata metadata
+     * @param array $options call options
+     * @return \Grpc\UnaryCall
+     */
+    public function FleetDeviceSummary(\Fatehan\Service\FleetDeviceSummaryRequest $argument,
+      $metadata = [], $options = []) {
+        return $this->_simpleRequest('/com.fatehan.services.ApiService/FleetDeviceSummary',
+        $argument,
+        ['\Fatehan\Service\FleetDeviceSummaryResponse', 'decode'],
+        $metadata, $options);
+    }
+
+    /**
      * List available subscription methods and related metadata.
      * @param \Fatehan\Service\SubscriptionMethodIndexRequest $argument input argument
      * @param array $metadata metadata

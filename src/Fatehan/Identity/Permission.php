@@ -2944,6 +2944,322 @@ class Permission
      * Generated from protobuf enum <code>RAHDARI_REPORT = 735;</code>
      */
     const RAHDARI_REPORT = 735;
+    /**
+     * Generated from protobuf enum <code>VENDOR_LIST = 736;</code>
+     */
+    const VENDOR_LIST = 736;
+    /**
+     * Generated from protobuf enum <code>VENDOR_CREATE = 737;</code>
+     */
+    const VENDOR_CREATE = 737;
+    /**
+     * Generated from protobuf enum <code>VENDOR_SHOW = 738;</code>
+     */
+    const VENDOR_SHOW = 738;
+    /**
+     * Generated from protobuf enum <code>VENDOR_UPDATE = 739;</code>
+     */
+    const VENDOR_UPDATE = 739;
+    /**
+     * Generated from protobuf enum <code>VENDOR_DELETE = 740;</code>
+     */
+    const VENDOR_DELETE = 740;
+    /**
+     * Generated from protobuf enum <code>VENDOR_ME = 741;</code>
+     */
+    const VENDOR_ME = 741;
+    /**
+     * Generated from protobuf enum <code>VENDOR_SUB = 742;</code>
+     */
+    const VENDOR_SUB = 742;
+    /**
+     * Generated from protobuf enum <code>EXPENSE_LIST = 743;</code>
+     */
+    const EXPENSE_LIST = 743;
+    /**
+     * Generated from protobuf enum <code>EXPENSE_CREATE = 744;</code>
+     */
+    const EXPENSE_CREATE = 744;
+    /**
+     * Generated from protobuf enum <code>EXPENSE_SHOW = 745;</code>
+     */
+    const EXPENSE_SHOW = 745;
+    /**
+     * Generated from protobuf enum <code>EXPENSE_UPDATE = 746;</code>
+     */
+    const EXPENSE_UPDATE = 746;
+    /**
+     * Generated from protobuf enum <code>EXPENSE_DELETE = 747;</code>
+     */
+    const EXPENSE_DELETE = 747;
+    /**
+     * Generated from protobuf enum <code>EXPENSE_ME = 748;</code>
+     */
+    const EXPENSE_ME = 748;
+    /**
+     * Generated from protobuf enum <code>EXPENSE_SUB = 749;</code>
+     */
+    const EXPENSE_SUB = 749;
+    /**
+     * Generated from protobuf enum <code>EXPENSE_APPROVE = 750;</code>
+     */
+    const EXPENSE_APPROVE = 750;
+    /**
+     * Generated from protobuf enum <code>EXPENSE_REPORT = 751;</code>
+     */
+    const EXPENSE_REPORT = 751;
+    /**
+     * Generated from protobuf enum <code>SERVICE_PROGRAM_LIST = 752;</code>
+     */
+    const SERVICE_PROGRAM_LIST = 752;
+    /**
+     * Generated from protobuf enum <code>SERVICE_PROGRAM_CREATE = 753;</code>
+     */
+    const SERVICE_PROGRAM_CREATE = 753;
+    /**
+     * Generated from protobuf enum <code>SERVICE_PROGRAM_SHOW = 754;</code>
+     */
+    const SERVICE_PROGRAM_SHOW = 754;
+    /**
+     * Generated from protobuf enum <code>SERVICE_PROGRAM_UPDATE = 755;</code>
+     */
+    const SERVICE_PROGRAM_UPDATE = 755;
+    /**
+     * Generated from protobuf enum <code>SERVICE_PROGRAM_DELETE = 756;</code>
+     */
+    const SERVICE_PROGRAM_DELETE = 756;
+    /**
+     * Generated from protobuf enum <code>SERVICE_PROGRAM_ME = 757;</code>
+     */
+    const SERVICE_PROGRAM_ME = 757;
+    /**
+     * Generated from protobuf enum <code>SERVICE_PROGRAM_SUB = 758;</code>
+     */
+    const SERVICE_PROGRAM_SUB = 758;
+    /**
+     * Generated from protobuf enum <code>ISSUE_LIST = 759;</code>
+     */
+    const ISSUE_LIST = 759;
+    /**
+     * Generated from protobuf enum <code>ISSUE_CREATE = 760;</code>
+     */
+    const ISSUE_CREATE = 760;
+    /**
+     * Generated from protobuf enum <code>ISSUE_SHOW = 761;</code>
+     */
+    const ISSUE_SHOW = 761;
+    /**
+     * Generated from protobuf enum <code>ISSUE_UPDATE = 762;</code>
+     */
+    const ISSUE_UPDATE = 762;
+    /**
+     * Generated from protobuf enum <code>ISSUE_DELETE = 763;</code>
+     */
+    const ISSUE_DELETE = 763;
+    /**
+     * Generated from protobuf enum <code>ISSUE_ME = 764;</code>
+     */
+    const ISSUE_ME = 764;
+    /**
+     * Generated from protobuf enum <code>ISSUE_SUB = 765;</code>
+     */
+    const ISSUE_SUB = 765;
+    /**
+     * Generated from protobuf enum <code>ISSUE_APPROVE = 766;</code>
+     */
+    const ISSUE_APPROVE = 766;
+    /**
+     * Generated from protobuf enum <code>INSPECTION_LIST = 767;</code>
+     */
+    const INSPECTION_LIST = 767;
+    /**
+     * Generated from protobuf enum <code>INSPECTION_CREATE = 768;</code>
+     */
+    const INSPECTION_CREATE = 768;
+    /**
+     * Generated from protobuf enum <code>INSPECTION_SHOW = 769;</code>
+     */
+    const INSPECTION_SHOW = 769;
+    /**
+     * Generated from protobuf enum <code>INSPECTION_UPDATE = 770;</code>
+     */
+    const INSPECTION_UPDATE = 770;
+    /**
+     * Generated from protobuf enum <code>INSPECTION_DELETE = 771;</code>
+     */
+    const INSPECTION_DELETE = 771;
+    /**
+     * Generated from protobuf enum <code>INSPECTION_ME = 772;</code>
+     */
+    const INSPECTION_ME = 772;
+    /**
+     * Generated from protobuf enum <code>INSPECTION_SUB = 773;</code>
+     */
+    const INSPECTION_SUB = 773;
+    /**
+     * Generated from protobuf enum <code>INSPECTION_APPROVE = 774;</code>
+     */
+    const INSPECTION_APPROVE = 774;
+    /**
+     * Generated from protobuf enum <code>INSPECTION_TEMPLATE_LIST = 775;</code>
+     */
+    const INSPECTION_TEMPLATE_LIST = 775;
+    /**
+     * Generated from protobuf enum <code>INSPECTION_TEMPLATE_CREATE = 776;</code>
+     */
+    const INSPECTION_TEMPLATE_CREATE = 776;
+    /**
+     * Generated from protobuf enum <code>INSPECTION_TEMPLATE_SHOW = 777;</code>
+     */
+    const INSPECTION_TEMPLATE_SHOW = 777;
+    /**
+     * Generated from protobuf enum <code>INSPECTION_TEMPLATE_UPDATE = 778;</code>
+     */
+    const INSPECTION_TEMPLATE_UPDATE = 778;
+    /**
+     * Generated from protobuf enum <code>INSPECTION_TEMPLATE_DELETE = 779;</code>
+     */
+    const INSPECTION_TEMPLATE_DELETE = 779;
+    /**
+     * Generated from protobuf enum <code>INSPECTION_TEMPLATE_ME = 780;</code>
+     */
+    const INSPECTION_TEMPLATE_ME = 780;
+    /**
+     * Generated from protobuf enum <code>INSPECTION_TEMPLATE_SUB = 781;</code>
+     */
+    const INSPECTION_TEMPLATE_SUB = 781;
+    /**
+     * Generated from protobuf enum <code>OUT_OF_SERVICE_LIST = 782;</code>
+     */
+    const OUT_OF_SERVICE_LIST = 782;
+    /**
+     * Generated from protobuf enum <code>OUT_OF_SERVICE_CREATE = 783;</code>
+     */
+    const OUT_OF_SERVICE_CREATE = 783;
+    /**
+     * Generated from protobuf enum <code>OUT_OF_SERVICE_SHOW = 784;</code>
+     */
+    const OUT_OF_SERVICE_SHOW = 784;
+    /**
+     * Generated from protobuf enum <code>OUT_OF_SERVICE_UPDATE = 785;</code>
+     */
+    const OUT_OF_SERVICE_UPDATE = 785;
+    /**
+     * Generated from protobuf enum <code>OUT_OF_SERVICE_DELETE = 786;</code>
+     */
+    const OUT_OF_SERVICE_DELETE = 786;
+    /**
+     * Generated from protobuf enum <code>OUT_OF_SERVICE_ME = 787;</code>
+     */
+    const OUT_OF_SERVICE_ME = 787;
+    /**
+     * Generated from protobuf enum <code>OUT_OF_SERVICE_SUB = 788;</code>
+     */
+    const OUT_OF_SERVICE_SUB = 788;
+    /**
+     * Generated from protobuf enum <code>FLEET_DOCUMENT_LIST = 789;</code>
+     */
+    const FLEET_DOCUMENT_LIST = 789;
+    /**
+     * Generated from protobuf enum <code>FLEET_DOCUMENT_CREATE = 790;</code>
+     */
+    const FLEET_DOCUMENT_CREATE = 790;
+    /**
+     * Generated from protobuf enum <code>FLEET_DOCUMENT_SHOW = 791;</code>
+     */
+    const FLEET_DOCUMENT_SHOW = 791;
+    /**
+     * Generated from protobuf enum <code>FLEET_DOCUMENT_UPDATE = 792;</code>
+     */
+    const FLEET_DOCUMENT_UPDATE = 792;
+    /**
+     * Generated from protobuf enum <code>FLEET_DOCUMENT_DELETE = 793;</code>
+     */
+    const FLEET_DOCUMENT_DELETE = 793;
+    /**
+     * Generated from protobuf enum <code>FLEET_DOCUMENT_ME = 794;</code>
+     */
+    const FLEET_DOCUMENT_ME = 794;
+    /**
+     * Generated from protobuf enum <code>FLEET_DOCUMENT_SUB = 795;</code>
+     */
+    const FLEET_DOCUMENT_SUB = 795;
+    /**
+     * Generated from protobuf enum <code>FLEET_DOCUMENT_APPROVE = 796;</code>
+     */
+    const FLEET_DOCUMENT_APPROVE = 796;
+    /**
+     * Generated from protobuf enum <code>DOCUMENT_REQUIREMENT_LIST = 797;</code>
+     */
+    const DOCUMENT_REQUIREMENT_LIST = 797;
+    /**
+     * Generated from protobuf enum <code>DOCUMENT_REQUIREMENT_CREATE = 798;</code>
+     */
+    const DOCUMENT_REQUIREMENT_CREATE = 798;
+    /**
+     * Generated from protobuf enum <code>DOCUMENT_REQUIREMENT_SHOW = 799;</code>
+     */
+    const DOCUMENT_REQUIREMENT_SHOW = 799;
+    /**
+     * Generated from protobuf enum <code>DOCUMENT_REQUIREMENT_UPDATE = 800;</code>
+     */
+    const DOCUMENT_REQUIREMENT_UPDATE = 800;
+    /**
+     * Generated from protobuf enum <code>DOCUMENT_REQUIREMENT_DELETE = 801;</code>
+     */
+    const DOCUMENT_REQUIREMENT_DELETE = 801;
+    /**
+     * Generated from protobuf enum <code>DOCUMENT_REQUIREMENT_ME = 802;</code>
+     */
+    const DOCUMENT_REQUIREMENT_ME = 802;
+    /**
+     * Generated from protobuf enum <code>DOCUMENT_REQUIREMENT_SUB = 803;</code>
+     */
+    const DOCUMENT_REQUIREMENT_SUB = 803;
+    /**
+     * Generated from protobuf enum <code>ODOMETER_OFFSET_LIST = 804;</code>
+     */
+    const ODOMETER_OFFSET_LIST = 804;
+    /**
+     * Generated from protobuf enum <code>ODOMETER_OFFSET_CREATE = 805;</code>
+     */
+    const ODOMETER_OFFSET_CREATE = 805;
+    /**
+     * Generated from protobuf enum <code>ODOMETER_OFFSET_SHOW = 806;</code>
+     */
+    const ODOMETER_OFFSET_SHOW = 806;
+    /**
+     * Generated from protobuf enum <code>ODOMETER_OFFSET_UPDATE = 807;</code>
+     */
+    const ODOMETER_OFFSET_UPDATE = 807;
+    /**
+     * Generated from protobuf enum <code>ODOMETER_OFFSET_DELETE = 808;</code>
+     */
+    const ODOMETER_OFFSET_DELETE = 808;
+    /**
+     * Generated from protobuf enum <code>ODOMETER_OFFSET_ME = 809;</code>
+     */
+    const ODOMETER_OFFSET_ME = 809;
+    /**
+     * Generated from protobuf enum <code>ODOMETER_OFFSET_SUB = 810;</code>
+     */
+    const ODOMETER_OFFSET_SUB = 810;
+    /**
+     * Generated from protobuf enum <code>MAINTENANCE_APPROVE = 811;</code>
+     */
+    const MAINTENANCE_APPROVE = 811;
+    /**
+     * Generated from protobuf enum <code>FLEET_INBOX_LIST = 812;</code>
+     */
+    const FLEET_INBOX_LIST = 812;
+    /**
+     * Generated from protobuf enum <code>FLEET_SETTING_SHOW = 813;</code>
+     */
+    const FLEET_SETTING_SHOW = 813;
+    /**
+     * Generated from protobuf enum <code>FLEET_SETTING_UPDATE = 814;</code>
+     */
+    const FLEET_SETTING_UPDATE = 814;
 
     private static $valueToName = [
         self::UNSPECIFIED => 'UNSPECIFIED',
@@ -3639,6 +3955,85 @@ class Permission
         self::CAR_ADDITIONAL_CREATE => 'CAR_ADDITIONAL_CREATE',
         self::CAR_ADDITIONAL_UPDATE => 'CAR_ADDITIONAL_UPDATE',
         self::RAHDARI_REPORT => 'RAHDARI_REPORT',
+        self::VENDOR_LIST => 'VENDOR_LIST',
+        self::VENDOR_CREATE => 'VENDOR_CREATE',
+        self::VENDOR_SHOW => 'VENDOR_SHOW',
+        self::VENDOR_UPDATE => 'VENDOR_UPDATE',
+        self::VENDOR_DELETE => 'VENDOR_DELETE',
+        self::VENDOR_ME => 'VENDOR_ME',
+        self::VENDOR_SUB => 'VENDOR_SUB',
+        self::EXPENSE_LIST => 'EXPENSE_LIST',
+        self::EXPENSE_CREATE => 'EXPENSE_CREATE',
+        self::EXPENSE_SHOW => 'EXPENSE_SHOW',
+        self::EXPENSE_UPDATE => 'EXPENSE_UPDATE',
+        self::EXPENSE_DELETE => 'EXPENSE_DELETE',
+        self::EXPENSE_ME => 'EXPENSE_ME',
+        self::EXPENSE_SUB => 'EXPENSE_SUB',
+        self::EXPENSE_APPROVE => 'EXPENSE_APPROVE',
+        self::EXPENSE_REPORT => 'EXPENSE_REPORT',
+        self::SERVICE_PROGRAM_LIST => 'SERVICE_PROGRAM_LIST',
+        self::SERVICE_PROGRAM_CREATE => 'SERVICE_PROGRAM_CREATE',
+        self::SERVICE_PROGRAM_SHOW => 'SERVICE_PROGRAM_SHOW',
+        self::SERVICE_PROGRAM_UPDATE => 'SERVICE_PROGRAM_UPDATE',
+        self::SERVICE_PROGRAM_DELETE => 'SERVICE_PROGRAM_DELETE',
+        self::SERVICE_PROGRAM_ME => 'SERVICE_PROGRAM_ME',
+        self::SERVICE_PROGRAM_SUB => 'SERVICE_PROGRAM_SUB',
+        self::ISSUE_LIST => 'ISSUE_LIST',
+        self::ISSUE_CREATE => 'ISSUE_CREATE',
+        self::ISSUE_SHOW => 'ISSUE_SHOW',
+        self::ISSUE_UPDATE => 'ISSUE_UPDATE',
+        self::ISSUE_DELETE => 'ISSUE_DELETE',
+        self::ISSUE_ME => 'ISSUE_ME',
+        self::ISSUE_SUB => 'ISSUE_SUB',
+        self::ISSUE_APPROVE => 'ISSUE_APPROVE',
+        self::INSPECTION_LIST => 'INSPECTION_LIST',
+        self::INSPECTION_CREATE => 'INSPECTION_CREATE',
+        self::INSPECTION_SHOW => 'INSPECTION_SHOW',
+        self::INSPECTION_UPDATE => 'INSPECTION_UPDATE',
+        self::INSPECTION_DELETE => 'INSPECTION_DELETE',
+        self::INSPECTION_ME => 'INSPECTION_ME',
+        self::INSPECTION_SUB => 'INSPECTION_SUB',
+        self::INSPECTION_APPROVE => 'INSPECTION_APPROVE',
+        self::INSPECTION_TEMPLATE_LIST => 'INSPECTION_TEMPLATE_LIST',
+        self::INSPECTION_TEMPLATE_CREATE => 'INSPECTION_TEMPLATE_CREATE',
+        self::INSPECTION_TEMPLATE_SHOW => 'INSPECTION_TEMPLATE_SHOW',
+        self::INSPECTION_TEMPLATE_UPDATE => 'INSPECTION_TEMPLATE_UPDATE',
+        self::INSPECTION_TEMPLATE_DELETE => 'INSPECTION_TEMPLATE_DELETE',
+        self::INSPECTION_TEMPLATE_ME => 'INSPECTION_TEMPLATE_ME',
+        self::INSPECTION_TEMPLATE_SUB => 'INSPECTION_TEMPLATE_SUB',
+        self::OUT_OF_SERVICE_LIST => 'OUT_OF_SERVICE_LIST',
+        self::OUT_OF_SERVICE_CREATE => 'OUT_OF_SERVICE_CREATE',
+        self::OUT_OF_SERVICE_SHOW => 'OUT_OF_SERVICE_SHOW',
+        self::OUT_OF_SERVICE_UPDATE => 'OUT_OF_SERVICE_UPDATE',
+        self::OUT_OF_SERVICE_DELETE => 'OUT_OF_SERVICE_DELETE',
+        self::OUT_OF_SERVICE_ME => 'OUT_OF_SERVICE_ME',
+        self::OUT_OF_SERVICE_SUB => 'OUT_OF_SERVICE_SUB',
+        self::FLEET_DOCUMENT_LIST => 'FLEET_DOCUMENT_LIST',
+        self::FLEET_DOCUMENT_CREATE => 'FLEET_DOCUMENT_CREATE',
+        self::FLEET_DOCUMENT_SHOW => 'FLEET_DOCUMENT_SHOW',
+        self::FLEET_DOCUMENT_UPDATE => 'FLEET_DOCUMENT_UPDATE',
+        self::FLEET_DOCUMENT_DELETE => 'FLEET_DOCUMENT_DELETE',
+        self::FLEET_DOCUMENT_ME => 'FLEET_DOCUMENT_ME',
+        self::FLEET_DOCUMENT_SUB => 'FLEET_DOCUMENT_SUB',
+        self::FLEET_DOCUMENT_APPROVE => 'FLEET_DOCUMENT_APPROVE',
+        self::DOCUMENT_REQUIREMENT_LIST => 'DOCUMENT_REQUIREMENT_LIST',
+        self::DOCUMENT_REQUIREMENT_CREATE => 'DOCUMENT_REQUIREMENT_CREATE',
+        self::DOCUMENT_REQUIREMENT_SHOW => 'DOCUMENT_REQUIREMENT_SHOW',
+        self::DOCUMENT_REQUIREMENT_UPDATE => 'DOCUMENT_REQUIREMENT_UPDATE',
+        self::DOCUMENT_REQUIREMENT_DELETE => 'DOCUMENT_REQUIREMENT_DELETE',
+        self::DOCUMENT_REQUIREMENT_ME => 'DOCUMENT_REQUIREMENT_ME',
+        self::DOCUMENT_REQUIREMENT_SUB => 'DOCUMENT_REQUIREMENT_SUB',
+        self::ODOMETER_OFFSET_LIST => 'ODOMETER_OFFSET_LIST',
+        self::ODOMETER_OFFSET_CREATE => 'ODOMETER_OFFSET_CREATE',
+        self::ODOMETER_OFFSET_SHOW => 'ODOMETER_OFFSET_SHOW',
+        self::ODOMETER_OFFSET_UPDATE => 'ODOMETER_OFFSET_UPDATE',
+        self::ODOMETER_OFFSET_DELETE => 'ODOMETER_OFFSET_DELETE',
+        self::ODOMETER_OFFSET_ME => 'ODOMETER_OFFSET_ME',
+        self::ODOMETER_OFFSET_SUB => 'ODOMETER_OFFSET_SUB',
+        self::MAINTENANCE_APPROVE => 'MAINTENANCE_APPROVE',
+        self::FLEET_INBOX_LIST => 'FLEET_INBOX_LIST',
+        self::FLEET_SETTING_SHOW => 'FLEET_SETTING_SHOW',
+        self::FLEET_SETTING_UPDATE => 'FLEET_SETTING_UPDATE',
     ];
 
     public static function name($value)

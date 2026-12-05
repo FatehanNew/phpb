@@ -28,12 +28,27 @@ class MaintenanceStatus
      * Generated from protobuf enum <code>ACCEPTED = 3;</code>
      */
     const ACCEPTED = 3;
+    /**
+     * Generated from protobuf enum <code>IN_PROGRESS = 4;</code>
+     */
+    const IN_PROGRESS = 4;
+    /**
+     * Generated from protobuf enum <code>SUBMITTED = 5;</code>
+     */
+    const SUBMITTED = 5;
+    /**
+     * Generated from protobuf enum <code>REJECTED = 6;</code>
+     */
+    const REJECTED = 6;
 
     private static $valueToName = [
         self::RUNNING => 'RUNNING',
         self::FINISHED => 'FINISHED',
         self::CANCELED => 'CANCELED',
         self::ACCEPTED => 'ACCEPTED',
+        self::IN_PROGRESS => 'IN_PROGRESS',
+        self::SUBMITTED => 'SUBMITTED',
+        self::REJECTED => 'REJECTED',
     ];
 
     public static function name($value)
