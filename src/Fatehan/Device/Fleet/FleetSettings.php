@@ -46,6 +46,10 @@ class FleetSettings extends \Google\Protobuf\Internal\Message
      * Generated from protobuf field <code>uint32 export_ttl_days = 8 [json_name = "export_ttl_days"];</code>
      */
     protected $export_ttl_days = 0;
+    /**
+     * Generated from protobuf field <code>uint32 annual_km_estimate = 9 [json_name = "annual_km_estimate"];</code>
+     */
+    protected $annual_km_estimate = 0;
 
     /**
      * Constructor.
@@ -61,6 +65,7 @@ class FleetSettings extends \Google\Protobuf\Internal\Message
      *     @type int $visit_min_stay_minutes
      *     @type int $document_remind_days
      *     @type int $export_ttl_days
+     *     @type int $annual_km_estimate
      * }
      */
     public function __construct($data = NULL) {
@@ -240,6 +245,28 @@ class FleetSettings extends \Google\Protobuf\Internal\Message
     {
         GPBUtil::checkUint32($var);
         $this->export_ttl_days = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>uint32 annual_km_estimate = 9 [json_name = "annual_km_estimate"];</code>
+     * @return int
+     */
+    public function getAnnualKmEstimate()
+    {
+        return $this->annual_km_estimate;
+    }
+
+    /**
+     * Generated from protobuf field <code>uint32 annual_km_estimate = 9 [json_name = "annual_km_estimate"];</code>
+     * @param int $var
+     * @return $this
+     */
+    public function setAnnualKmEstimate(int $var)
+    {
+        GPBUtil::checkUint32($var);
+        $this->annual_km_estimate = $var;
 
         return $this;
     }

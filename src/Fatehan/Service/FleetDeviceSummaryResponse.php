@@ -58,6 +58,10 @@ class FleetDeviceSummaryResponse extends \Google\Protobuf\Internal\Message
      * Generated from protobuf field <code>uint32 cost = 11 [json_name = "cost"];</code>
      */
     protected $cost = 0;
+    /**
+     * Generated from protobuf field <code>optional .com.fatehan.devices.Maintenance out_of_service_entry = 12 [json_name = "out_of_service_entry"];</code>
+     */
+    protected $out_of_service_entry = null;
 
     /**
      * Constructor.
@@ -76,6 +80,7 @@ class FleetDeviceSummaryResponse extends \Google\Protobuf\Internal\Message
      *     @type float $month_expense
      *     @type \Fatehan\Device\Fleet\FleetInboxItem[] $inbox
      *     @type int $cost
+     *     @type \Fatehan\Device\Maintenance\Maintenance $out_of_service_entry
      * }
      */
     public function __construct($data = NULL) {
@@ -376,6 +381,37 @@ class FleetDeviceSummaryResponse extends \Google\Protobuf\Internal\Message
     {
         GPBUtil::checkUint32($var);
         $this->cost = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>optional .com.fatehan.devices.Maintenance out_of_service_entry = 12 [json_name = "out_of_service_entry"];</code>
+     * @return \Fatehan\Device\Maintenance\Maintenance|null
+     */
+    public function getOutOfServiceEntry()
+    {
+        return $this->out_of_service_entry;
+    }
+
+    public function hasOutOfServiceEntry()
+    {
+        return isset($this->out_of_service_entry);
+    }
+
+    public function clearOutOfServiceEntry()
+    {
+        unset($this->out_of_service_entry);
+    }
+
+    /**
+     * Generated from protobuf field <code>optional .com.fatehan.devices.Maintenance out_of_service_entry = 12 [json_name = "out_of_service_entry"];</code>
+     * @param \Fatehan\Device\Maintenance\Maintenance $var
+     * @return $this
+     */
+    public function setOutOfServiceEntry(\Fatehan\Device\Maintenance\Maintenance|null $var)
+    {
+        $this->out_of_service_entry = $var;
 
         return $this;
     }

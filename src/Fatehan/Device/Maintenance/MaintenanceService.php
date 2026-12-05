@@ -86,6 +86,62 @@ class MaintenanceService extends \Google\Protobuf\Internal\Message
      * Generated from protobuf field <code>optional string description = 18 [json_name = "description"];</code>
      */
     protected $description = null;
+    /**
+     * Generated from protobuf field <code>.com.fatehan.devices.MaintenanceService.SafetyClass safety_class = 19 [json_name = "safety_class"];</code>
+     */
+    protected $safety_class = 0;
+    /**
+     * Generated from protobuf field <code>optional string trigger_report_keywords = 20 [json_name = "trigger_report_keywords"];</code>
+     */
+    protected $trigger_report_keywords = null;
+    /**
+     * Generated from protobuf field <code>optional .com.fatehan.devices.FleetDocumentType trigger_doc_type = 21 [json_name = "trigger_doc_type"];</code>
+     */
+    protected $trigger_doc_type = null;
+    /**
+     * Generated from protobuf field <code>bool require_visit = 22 [json_name = "require_visit"];</code>
+     */
+    protected $require_visit = false;
+    /**
+     * Generated from protobuf field <code>optional uint64 default_vendor_id = 23 [json_name = "default_vendor_id"];</code>
+     */
+    protected $default_vendor_id = null;
+    /**
+     * Generated from protobuf field <code>optional double estimate = 24 [json_name = "estimate"];</code>
+     */
+    protected $estimate = null;
+    /**
+     * Generated from protobuf field <code>bool near_notify_driver = 25 [json_name = "near_notify_driver"];</code>
+     */
+    protected $near_notify_driver = false;
+    /**
+     * Generated from protobuf field <code>bool near_notify_manager = 26 [json_name = "near_notify_manager"];</code>
+     */
+    protected $near_notify_manager = false;
+    /**
+     * Generated from protobuf field <code>bool due_daily_reminder = 27 [json_name = "due_daily_reminder"];</code>
+     */
+    protected $due_daily_reminder = false;
+    /**
+     * Generated from protobuf field <code>bool due_mark_vehicle = 28 [json_name = "due_mark_vehicle"];</code>
+     */
+    protected $due_mark_vehicle = false;
+    /**
+     * Generated from protobuf field <code>repeated .com.fatehan.devices.MaintenanceAlertStep overdue_steps = 29 [json_name = "overdue_steps"];</code>
+     */
+    private $overdue_steps;
+    /**
+     * Generated from protobuf field <code>optional uint64 template_id = 30 [json_name = "template_id"];</code>
+     */
+    protected $template_id = null;
+    /**
+     * Generated from protobuf field <code>optional .com.fatehan.devices.Vendor default_vendor = 31 [json_name = "default_vendor"];</code>
+     */
+    protected $default_vendor = null;
+    /**
+     * Generated from protobuf field <code>repeated uint64 program_ids = 32 [json_name = "program_ids"];</code>
+     */
+    private $program_ids;
 
     /**
      * Constructor.
@@ -111,6 +167,20 @@ class MaintenanceService extends \Google\Protobuf\Internal\Message
      *     @type int[]|string[] $notify_role_ids
      *     @type bool $is_active
      *     @type string $description
+     *     @type int $safety_class
+     *     @type string $trigger_report_keywords
+     *     @type int $trigger_doc_type
+     *     @type bool $require_visit
+     *     @type int|string $default_vendor_id
+     *     @type float $estimate
+     *     @type bool $near_notify_driver
+     *     @type bool $near_notify_manager
+     *     @type bool $due_daily_reminder
+     *     @type bool $due_mark_vehicle
+     *     @type \Fatehan\Device\Maintenance\MaintenanceAlertStep[] $overdue_steps
+     *     @type int|string $template_id
+     *     @type \Fatehan\Device\Fleet\Vendor $default_vendor
+     *     @type int[]|string[] $program_ids
      * }
      */
     public function __construct($data = NULL) {
@@ -615,6 +685,367 @@ class MaintenanceService extends \Google\Protobuf\Internal\Message
     {
         GPBUtil::checkString($var, true);
         $this->description = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>.com.fatehan.devices.MaintenanceService.SafetyClass safety_class = 19 [json_name = "safety_class"];</code>
+     * @return int one of the values in {@see \Fatehan\Device\Maintenance\MaintenanceService\SafetyClass}
+     */
+    public function getSafetyClass()
+    {
+        return $this->safety_class;
+    }
+
+    /**
+     * Generated from protobuf field <code>.com.fatehan.devices.MaintenanceService.SafetyClass safety_class = 19 [json_name = "safety_class"];</code>
+     * @param int $var one of the values in {@see \Fatehan\Device\Maintenance\MaintenanceService\SafetyClass}
+     * @return $this
+     */
+    public function setSafetyClass(int $var)
+    {
+        GPBUtil::checkEnum($var, \Fatehan\Device\Maintenance\MaintenanceService\SafetyClass::class);
+        $this->safety_class = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>optional string trigger_report_keywords = 20 [json_name = "trigger_report_keywords"];</code>
+     * @return string
+     */
+    public function getTriggerReportKeywords()
+    {
+        return isset($this->trigger_report_keywords) ? $this->trigger_report_keywords : '';
+    }
+
+    public function hasTriggerReportKeywords()
+    {
+        return isset($this->trigger_report_keywords);
+    }
+
+    public function clearTriggerReportKeywords()
+    {
+        unset($this->trigger_report_keywords);
+    }
+
+    /**
+     * Generated from protobuf field <code>optional string trigger_report_keywords = 20 [json_name = "trigger_report_keywords"];</code>
+     * @param string $var
+     * @return $this
+     */
+    public function setTriggerReportKeywords(string $var)
+    {
+        GPBUtil::checkString($var, true);
+        $this->trigger_report_keywords = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>optional .com.fatehan.devices.FleetDocumentType trigger_doc_type = 21 [json_name = "trigger_doc_type"];</code>
+     * @return int one of the values in {@see \Fatehan\Device\Fleet\FleetDocumentType}
+     */
+    public function getTriggerDocType()
+    {
+        return isset($this->trigger_doc_type) ? $this->trigger_doc_type : 0;
+    }
+
+    public function hasTriggerDocType()
+    {
+        return isset($this->trigger_doc_type);
+    }
+
+    public function clearTriggerDocType()
+    {
+        unset($this->trigger_doc_type);
+    }
+
+    /**
+     * Generated from protobuf field <code>optional .com.fatehan.devices.FleetDocumentType trigger_doc_type = 21 [json_name = "trigger_doc_type"];</code>
+     * @param int $var one of the values in {@see \Fatehan\Device\Fleet\FleetDocumentType}
+     * @return $this
+     */
+    public function setTriggerDocType(int $var)
+    {
+        GPBUtil::checkEnum($var, \Fatehan\Device\Fleet\FleetDocumentType::class);
+        $this->trigger_doc_type = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>bool require_visit = 22 [json_name = "require_visit"];</code>
+     * @return bool
+     */
+    public function getRequireVisit()
+    {
+        return $this->require_visit;
+    }
+
+    /**
+     * Generated from protobuf field <code>bool require_visit = 22 [json_name = "require_visit"];</code>
+     * @param bool $var
+     * @return $this
+     */
+    public function setRequireVisit(bool $var)
+    {
+        $this->require_visit = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>optional uint64 default_vendor_id = 23 [json_name = "default_vendor_id"];</code>
+     * @return int|string
+     */
+    public function getDefaultVendorId()
+    {
+        return isset($this->default_vendor_id) ? $this->default_vendor_id : GPBUtil::compatibleInt64(0, '0');
+    }
+
+    public function hasDefaultVendorId()
+    {
+        return isset($this->default_vendor_id);
+    }
+
+    public function clearDefaultVendorId()
+    {
+        unset($this->default_vendor_id);
+    }
+
+    /**
+     * Generated from protobuf field <code>optional uint64 default_vendor_id = 23 [json_name = "default_vendor_id"];</code>
+     * @param int|string $var
+     * @return $this
+     */
+    public function setDefaultVendorId(int|string $var)
+    {
+        GPBUtil::checkUint64($var);
+        $this->default_vendor_id = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>optional double estimate = 24 [json_name = "estimate"];</code>
+     * @return float
+     */
+    public function getEstimate()
+    {
+        return isset($this->estimate) ? $this->estimate : 0.0;
+    }
+
+    public function hasEstimate()
+    {
+        return isset($this->estimate);
+    }
+
+    public function clearEstimate()
+    {
+        unset($this->estimate);
+    }
+
+    /**
+     * Generated from protobuf field <code>optional double estimate = 24 [json_name = "estimate"];</code>
+     * @param float $var
+     * @return $this
+     */
+    public function setEstimate(float $var)
+    {
+        $this->estimate = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>bool near_notify_driver = 25 [json_name = "near_notify_driver"];</code>
+     * @return bool
+     */
+    public function getNearNotifyDriver()
+    {
+        return $this->near_notify_driver;
+    }
+
+    /**
+     * Generated from protobuf field <code>bool near_notify_driver = 25 [json_name = "near_notify_driver"];</code>
+     * @param bool $var
+     * @return $this
+     */
+    public function setNearNotifyDriver(bool $var)
+    {
+        $this->near_notify_driver = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>bool near_notify_manager = 26 [json_name = "near_notify_manager"];</code>
+     * @return bool
+     */
+    public function getNearNotifyManager()
+    {
+        return $this->near_notify_manager;
+    }
+
+    /**
+     * Generated from protobuf field <code>bool near_notify_manager = 26 [json_name = "near_notify_manager"];</code>
+     * @param bool $var
+     * @return $this
+     */
+    public function setNearNotifyManager(bool $var)
+    {
+        $this->near_notify_manager = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>bool due_daily_reminder = 27 [json_name = "due_daily_reminder"];</code>
+     * @return bool
+     */
+    public function getDueDailyReminder()
+    {
+        return $this->due_daily_reminder;
+    }
+
+    /**
+     * Generated from protobuf field <code>bool due_daily_reminder = 27 [json_name = "due_daily_reminder"];</code>
+     * @param bool $var
+     * @return $this
+     */
+    public function setDueDailyReminder(bool $var)
+    {
+        $this->due_daily_reminder = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>bool due_mark_vehicle = 28 [json_name = "due_mark_vehicle"];</code>
+     * @return bool
+     */
+    public function getDueMarkVehicle()
+    {
+        return $this->due_mark_vehicle;
+    }
+
+    /**
+     * Generated from protobuf field <code>bool due_mark_vehicle = 28 [json_name = "due_mark_vehicle"];</code>
+     * @param bool $var
+     * @return $this
+     */
+    public function setDueMarkVehicle(bool $var)
+    {
+        $this->due_mark_vehicle = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>repeated .com.fatehan.devices.MaintenanceAlertStep overdue_steps = 29 [json_name = "overdue_steps"];</code>
+     * @return RepeatedField<\Fatehan\Device\Maintenance\MaintenanceAlertStep>
+     */
+    public function getOverdueSteps()
+    {
+        return $this->overdue_steps;
+    }
+
+    /**
+     * Generated from protobuf field <code>repeated .com.fatehan.devices.MaintenanceAlertStep overdue_steps = 29 [json_name = "overdue_steps"];</code>
+     * @param \Fatehan\Device\Maintenance\MaintenanceAlertStep[] $var
+     * @return $this
+     */
+    public function setOverdueSteps(array|RepeatedField $var)
+    {
+        $arr = GPBUtil::checkRepeatedField($var, \Google\Protobuf\Internal\GPBType::MESSAGE, \Fatehan\Device\Maintenance\MaintenanceAlertStep::class);
+        $this->overdue_steps = $arr;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>optional uint64 template_id = 30 [json_name = "template_id"];</code>
+     * @return int|string
+     */
+    public function getTemplateId()
+    {
+        return isset($this->template_id) ? $this->template_id : GPBUtil::compatibleInt64(0, '0');
+    }
+
+    public function hasTemplateId()
+    {
+        return isset($this->template_id);
+    }
+
+    public function clearTemplateId()
+    {
+        unset($this->template_id);
+    }
+
+    /**
+     * Generated from protobuf field <code>optional uint64 template_id = 30 [json_name = "template_id"];</code>
+     * @param int|string $var
+     * @return $this
+     */
+    public function setTemplateId(int|string $var)
+    {
+        GPBUtil::checkUint64($var);
+        $this->template_id = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>optional .com.fatehan.devices.Vendor default_vendor = 31 [json_name = "default_vendor"];</code>
+     * @return \Fatehan\Device\Fleet\Vendor|null
+     */
+    public function getDefaultVendor()
+    {
+        return $this->default_vendor;
+    }
+
+    public function hasDefaultVendor()
+    {
+        return isset($this->default_vendor);
+    }
+
+    public function clearDefaultVendor()
+    {
+        unset($this->default_vendor);
+    }
+
+    /**
+     * Generated from protobuf field <code>optional .com.fatehan.devices.Vendor default_vendor = 31 [json_name = "default_vendor"];</code>
+     * @param \Fatehan\Device\Fleet\Vendor $var
+     * @return $this
+     */
+    public function setDefaultVendor(\Fatehan\Device\Fleet\Vendor|null $var)
+    {
+        $this->default_vendor = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>repeated uint64 program_ids = 32 [json_name = "program_ids"];</code>
+     * @return RepeatedField<int>|RepeatedField<string>
+     */
+    public function getProgramIds()
+    {
+        return $this->program_ids;
+    }
+
+    /**
+     * Generated from protobuf field <code>repeated uint64 program_ids = 32 [json_name = "program_ids"];</code>
+     * @param int[]|string[] $var
+     * @return $this
+     */
+    public function setProgramIds(array|RepeatedField $var)
+    {
+        $arr = GPBUtil::checkRepeatedField($var, \Google\Protobuf\Internal\GPBType::UINT64);
+        $this->program_ids = $arr;
 
         return $this;
     }

@@ -54,6 +54,10 @@ class ServiceProgram extends \Google\Protobuf\Internal\Message
      * Generated from protobuf field <code>optional .google.protobuf.Timestamp updated_at = 10 [json_name = "updated_at"];</code>
      */
     protected $updated_at = null;
+    /**
+     * Generated from protobuf field <code>optional double annual_estimate = 11 [json_name = "annual_estimate"];</code>
+     */
+    protected $annual_estimate = null;
 
     /**
      * Constructor.
@@ -71,6 +75,7 @@ class ServiceProgram extends \Google\Protobuf\Internal\Message
      *     @type int|string $created_by
      *     @type \Google\Protobuf\Timestamp $created_at
      *     @type \Google\Protobuf\Timestamp $updated_at
+     *     @type float $annual_estimate
      * }
      */
     public function __construct($data = NULL) {
@@ -331,6 +336,37 @@ class ServiceProgram extends \Google\Protobuf\Internal\Message
     public function setUpdatedAt(\Google\Protobuf\Timestamp|null $var)
     {
         $this->updated_at = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>optional double annual_estimate = 11 [json_name = "annual_estimate"];</code>
+     * @return float
+     */
+    public function getAnnualEstimate()
+    {
+        return isset($this->annual_estimate) ? $this->annual_estimate : 0.0;
+    }
+
+    public function hasAnnualEstimate()
+    {
+        return isset($this->annual_estimate);
+    }
+
+    public function clearAnnualEstimate()
+    {
+        unset($this->annual_estimate);
+    }
+
+    /**
+     * Generated from protobuf field <code>optional double annual_estimate = 11 [json_name = "annual_estimate"];</code>
+     * @param float $var
+     * @return $this
+     */
+    public function setAnnualEstimate(float $var)
+    {
+        $this->annual_estimate = $var;
 
         return $this;
     }

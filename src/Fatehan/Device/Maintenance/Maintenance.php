@@ -210,6 +210,34 @@ class Maintenance extends \Google\Protobuf\Internal\Message
      * Generated from protobuf field <code>repeated .com.fatehan.devices.FleetDocument files = 49 [json_name = "files"];</code>
      */
     private $files;
+    /**
+     * Generated from protobuf field <code>optional double estimated_cost = 50 [json_name = "estimated_cost"];</code>
+     */
+    protected $estimated_cost = null;
+    /**
+     * Generated from protobuf field <code>optional .google.protobuf.Timestamp accepted_at = 51 [json_name = "accepted_at"];</code>
+     */
+    protected $accepted_at = null;
+    /**
+     * Generated from protobuf field <code>.com.fatehan.devices.Maintenance.Source source = 52 [json_name = "source"];</code>
+     */
+    protected $source = 0;
+    /**
+     * Generated from protobuf field <code>optional .com.fatehan.devices.ServiceProgram program = 53 [json_name = "program"];</code>
+     */
+    protected $program = null;
+    /**
+     * Generated from protobuf field <code>optional string device_name = 54 [json_name = "device_name"];</code>
+     */
+    protected $device_name = null;
+    /**
+     * Generated from protobuf field <code>optional .google.protobuf.Timestamp submitted_at = 55 [json_name = "submitted_at"];</code>
+     */
+    protected $submitted_at = null;
+    /**
+     * Generated from protobuf field <code>optional string assignee_name = 56 [json_name = "assignee_name"];</code>
+     */
+    protected $assignee_name = null;
 
     /**
      * Constructor.
@@ -266,6 +294,13 @@ class Maintenance extends \Google\Protobuf\Internal\Message
      *     @type \Fatehan\Device\Fleet\Issue[] $open_issues
      *     @type \Fatehan\Device\Fleet\Issue[] $issues
      *     @type \Fatehan\Device\Fleet\FleetDocument[] $files
+     *     @type float $estimated_cost
+     *     @type \Google\Protobuf\Timestamp $accepted_at
+     *     @type int $source
+     *     @type \Fatehan\Device\Fleet\ServiceProgram $program
+     *     @type string $device_name
+     *     @type \Google\Protobuf\Timestamp $submitted_at
+     *     @type string $assignee_name
      * }
      */
     public function __construct($data = NULL) {
@@ -1653,6 +1688,216 @@ class Maintenance extends \Google\Protobuf\Internal\Message
     {
         $arr = GPBUtil::checkRepeatedField($var, \Google\Protobuf\Internal\GPBType::MESSAGE, \Fatehan\Device\Fleet\FleetDocument::class);
         $this->files = $arr;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>optional double estimated_cost = 50 [json_name = "estimated_cost"];</code>
+     * @return float
+     */
+    public function getEstimatedCost()
+    {
+        return isset($this->estimated_cost) ? $this->estimated_cost : 0.0;
+    }
+
+    public function hasEstimatedCost()
+    {
+        return isset($this->estimated_cost);
+    }
+
+    public function clearEstimatedCost()
+    {
+        unset($this->estimated_cost);
+    }
+
+    /**
+     * Generated from protobuf field <code>optional double estimated_cost = 50 [json_name = "estimated_cost"];</code>
+     * @param float $var
+     * @return $this
+     */
+    public function setEstimatedCost(float $var)
+    {
+        $this->estimated_cost = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>optional .google.protobuf.Timestamp accepted_at = 51 [json_name = "accepted_at"];</code>
+     * @return \Google\Protobuf\Timestamp|null
+     */
+    public function getAcceptedAt()
+    {
+        return $this->accepted_at;
+    }
+
+    public function hasAcceptedAt()
+    {
+        return isset($this->accepted_at);
+    }
+
+    public function clearAcceptedAt()
+    {
+        unset($this->accepted_at);
+    }
+
+    /**
+     * Generated from protobuf field <code>optional .google.protobuf.Timestamp accepted_at = 51 [json_name = "accepted_at"];</code>
+     * @param \Google\Protobuf\Timestamp $var
+     * @return $this
+     */
+    public function setAcceptedAt(\Google\Protobuf\Timestamp|null $var)
+    {
+        $this->accepted_at = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>.com.fatehan.devices.Maintenance.Source source = 52 [json_name = "source"];</code>
+     * @return int one of the values in {@see \Fatehan\Device\Maintenance\Maintenance\Source}
+     */
+    public function getSource()
+    {
+        return $this->source;
+    }
+
+    /**
+     * Generated from protobuf field <code>.com.fatehan.devices.Maintenance.Source source = 52 [json_name = "source"];</code>
+     * @param int $var one of the values in {@see \Fatehan\Device\Maintenance\Maintenance\Source}
+     * @return $this
+     */
+    public function setSource(int $var)
+    {
+        GPBUtil::checkEnum($var, \Fatehan\Device\Maintenance\Maintenance\Source::class);
+        $this->source = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>optional .com.fatehan.devices.ServiceProgram program = 53 [json_name = "program"];</code>
+     * @return \Fatehan\Device\Fleet\ServiceProgram|null
+     */
+    public function getProgram()
+    {
+        return $this->program;
+    }
+
+    public function hasProgram()
+    {
+        return isset($this->program);
+    }
+
+    public function clearProgram()
+    {
+        unset($this->program);
+    }
+
+    /**
+     * Generated from protobuf field <code>optional .com.fatehan.devices.ServiceProgram program = 53 [json_name = "program"];</code>
+     * @param \Fatehan\Device\Fleet\ServiceProgram $var
+     * @return $this
+     */
+    public function setProgram(\Fatehan\Device\Fleet\ServiceProgram|null $var)
+    {
+        $this->program = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>optional string device_name = 54 [json_name = "device_name"];</code>
+     * @return string
+     */
+    public function getDeviceName()
+    {
+        return isset($this->device_name) ? $this->device_name : '';
+    }
+
+    public function hasDeviceName()
+    {
+        return isset($this->device_name);
+    }
+
+    public function clearDeviceName()
+    {
+        unset($this->device_name);
+    }
+
+    /**
+     * Generated from protobuf field <code>optional string device_name = 54 [json_name = "device_name"];</code>
+     * @param string $var
+     * @return $this
+     */
+    public function setDeviceName(string $var)
+    {
+        GPBUtil::checkString($var, true);
+        $this->device_name = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>optional .google.protobuf.Timestamp submitted_at = 55 [json_name = "submitted_at"];</code>
+     * @return \Google\Protobuf\Timestamp|null
+     */
+    public function getSubmittedAt()
+    {
+        return $this->submitted_at;
+    }
+
+    public function hasSubmittedAt()
+    {
+        return isset($this->submitted_at);
+    }
+
+    public function clearSubmittedAt()
+    {
+        unset($this->submitted_at);
+    }
+
+    /**
+     * Generated from protobuf field <code>optional .google.protobuf.Timestamp submitted_at = 55 [json_name = "submitted_at"];</code>
+     * @param \Google\Protobuf\Timestamp $var
+     * @return $this
+     */
+    public function setSubmittedAt(\Google\Protobuf\Timestamp|null $var)
+    {
+        $this->submitted_at = $var;
+
+        return $this;
+    }
+
+    /**
+     * Generated from protobuf field <code>optional string assignee_name = 56 [json_name = "assignee_name"];</code>
+     * @return string
+     */
+    public function getAssigneeName()
+    {
+        return isset($this->assignee_name) ? $this->assignee_name : '';
+    }
+
+    public function hasAssigneeName()
+    {
+        return isset($this->assignee_name);
+    }
+
+    public function clearAssigneeName()
+    {
+        unset($this->assignee_name);
+    }
+
+    /**
+     * Generated from protobuf field <code>optional string assignee_name = 56 [json_name = "assignee_name"];</code>
+     * @param string $var
+     * @return $this
+     */
+    public function setAssigneeName(string $var)
+    {
+        GPBUtil::checkString($var, true);
+        $this->assignee_name = $var;
 
         return $this;
     }
